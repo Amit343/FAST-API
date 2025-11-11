@@ -1,0 +1,33 @@
+my_fastapi_app/
+├── app/                  # Core application code
+│   ├── __init__.py       # Makes 'app' a package
+│   ├── main.py           # Entry point: Creates the FastAPI app instance
+│   ├── config.py         # Configuration settings (e.g., env vars, database URL)
+│   ├── database.py       # Database engine and session management
+│   ├── models/           # SQLAlchemy models (define tables here)
+│   │   ├── __init__.py
+│   │   └── user.py       # Example: User model (table definition)
+│   ├── schemas/          # Pydantic schemas for request/response validation
+│   │   ├── __init__.py
+│   │   └── user.py       # Example: User schemas
+│   ├── crud/             # CRUD operations (Create, Read, Update, Delete)
+│   │   ├── __init__.py
+│   │   └── user.py       # Example: User CRUD functions
+│   ├── routers/          # API routers (endpoints)
+│   │   ├── __init__.py
+│   │   └── users.py      # Example: /users endpoints
+│   ├── dependencies.py   # Reusable dependencies (e.g., auth, DB session)
+│   └── utils.py          # Utility functions (e.g., hashing, logging)
+├── migrations/           # Alembic migrations for DB schema changes
+│   ├── env.py            # Alembic config
+│   ├── script.py.mako    # Migration script template
+│   └── versions/         # Auto-generated migration files
+├── tests/                # Unit/integration tests
+│   ├── __init__.py
+│   └── test_users.py     # Example tests
+├── .env                  # Environment variables (e.g., DATABASE_URL)
+├── .gitignore            # Ignore files (e.g., __pycache__, .env)
+├── alembic.ini           # Alembic configuration file
+├── requirements.txt      # Dependencies (e.g., fastapi, sqlalchemy, uvicorn)
+├── Dockerfile            # For containerization (production deployment)
+└── README.md             # Project documentation
